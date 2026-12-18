@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(background.png);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 80px;
+  background-size: cover;
+}
+
+.container {
+  background-color: whitesmoke;
+  width: 450px;
+  height: 600px;
+  border-radius: 15px;
+  justify-items: center;
+  padding: 25px;
+  border: 2px solid black;
+  box-shadow: 0px 0px 50px 15px rgb(120, 196, 228);
+}
+
+.head {
+  /* background-color: gray; */
+  height: 100px;
+  border-radius: 15px;
+}
+
+.logo {
+  background-image: url(dc.png);
+  height: 50px;
+  width: 100px;
+  margin-left: 133px;
+  background-size: cover;
+}
+
+.head-p1 {
+  text-align: center;
+  padding: 5px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.head-p2 {
+  text-align: center;
+  padding: 5px;
+  font-size: 15px;
+}
+
+.main-form {
+  margin: 25px;
+}
+
+.name {
+  /* margin-right: 230px; */
+  font-size: 1rem;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 380px;
+  height: 30px;
+  margin-top: 15px;
+  border-radius: 5px;
+  border-color: blue;
+  box-shadow: 2px 2px 2px solid black;
+  font-weight: bold;
+}
+
+.rateing {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.rateing-star {
+  margin-top: 5px;
+
+  color: black;
+  font-weight: bold;
+}
+
+.feedback {
+  font-size: 1rem;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+textarea {
+  margin-top: 5px;
+  width: 380px;
+  height: 70px;
+  border-radius: 5px;
+  border-color: blue;
+  box-shadow: 2px 2px 2px solid black;
+  font-weight: bold;
+}
+
+button {
+  width: 380px;
+  height: 50px;
+  margin-top: 10px;
+  background-color: rgb(0, 0, 255);
+  color: whitesmoke;
+  border-radius: 10px;
+  border-color: white;
+  box-shadow: 2px 2px 2px solid black;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.last-panel {
+  background-color: black;
+  color: white;
+  width: 450px;
+  text-align: center;
+  margin-top: 20px;
+  height: 65px;
+  border-radius: 0px 0px 15px 15px;
+}
+
+.last-p {
+  padding: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.copy-right {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
